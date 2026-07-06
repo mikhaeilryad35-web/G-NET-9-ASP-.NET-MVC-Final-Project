@@ -7,4 +7,8 @@
     <RootNamespace>G_NET_9_ASP_.NET_MVC_Final_Project</RootNamespace>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\GymManagement.BLL\GymManagement.BLL.csproj" />
+  </ItemGroup>
+
 </Project>
