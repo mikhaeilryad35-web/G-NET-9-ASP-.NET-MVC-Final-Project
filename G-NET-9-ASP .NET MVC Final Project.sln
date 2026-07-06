@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.36915.13 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GymManagement.PL", "GymManagement.PL.csproj", "{D6EC6AE0-324E-4A69-8637-0B25C74051AB}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GymManagement.DAL", "..\GymManagement.DAL\GymManagement.DAL.csproj", "{7C6AB208-E735-4FE7-BD86-E88B10B816F3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GymManagement.BLL", "..\GymManagement.BLL\GymManagement.BLL.csproj", "{BC93EFA9-BB49-49CC-B565-8F8E8DA1E7E9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{D6EC6AE0-324E-4A69-8637-0B25C74051AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D6EC6AE0-324E-4A69-8637-0B25C74051AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D6EC6AE0-324E-4A69-8637-0B25C74051AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C6AB208-E735-4FE7-BD86-E88B10B816F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C6AB208-E735-4FE7-BD86-E88B10B816F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C6AB208-E735-4FE7-BD86-E88B10B816F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C6AB208-E735-4FE7-BD86-E88B10B816F3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC93EFA9-BB49-49CC-B565-8F8E8DA1E7E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC93EFA9-BB49-49CC-B565-8F8E8DA1E7E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC93EFA9-BB49-49CC-B565-8F8E8DA1E7E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC93EFA9-BB49-49CC-B565-8F8E8DA1E7E9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
